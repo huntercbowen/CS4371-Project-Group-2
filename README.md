@@ -77,7 +77,7 @@ We added functionality to produce matplotlib *bar charts* and *confusion matrice
 
 **CICIoMT2024: A benchmark dataset for multi-protocol security assessment in IoMT by Sajjad Dadkhah, Euclides Carlos Pinto Neto, Raphael Ferreira, Reginald Chukwuka Molokwu, Somayeh Sadeghi, and Ali A. Ghorbani**: The paper by Mohammadi et al. (2024) uses the CICIoMT 2024 dataset introduced in this paper to train and evaluate the CNN Model.
 
-* [https://www.sciencedirect.com/science/article/pii/S2542660524002920]
+* [Link to paper](https://www.sciencedirect.com/science/article/pii/S2542660524002920)
 
 **An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks by Mohammad T. Ikhlas, Pohanyar K. Khil, Malik M. Aslam, and Muhammad K. Shahzad**: Extended the CNN model built by Mohammadi et al. (2024) by adding an LTSM layer, so the model can learn patterns in network traffic over time. They reported achieving higher accuracy than the results from the original CNN.
 
