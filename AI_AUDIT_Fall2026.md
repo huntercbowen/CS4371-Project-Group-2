@@ -37,7 +37,7 @@ One log per team, kept in the root of your GitHub repository and updated as you 
 | 4 | 10/30/2026 | Student Researcher | An idea to hide attack types that the model performed well with from the training set to see if the model can still identify them as attacks versus as benign. | OK | Yes | We verified which classes the model recommended to hide which were the ones that the model had great success in labeling correctly when testing. | John Mattes |
 | 5 | 11/24/2026 | Reproducability Checker | Generates a PNG file displaying the resulting confusion matrices using matplotlib. | OK | Yes | Compare outputs between PNG image and the terminal | Kyle Haake |
 | 6 | 11/28/2026 | Archaeologist | Found a paper that directly cites the Mohammadi et al (2024) paper. | OK | Yes | Checked the newer paper to ensure it actually cites the Mohammadi et al (2024) paper. Everything is correct except for the author names which was odd. | John Mattes |
-| 7 | | | | | | | |
+| 7 | 11/28/2026 | Archaeologist | Identified a significant source the Mohammadi et al (2024) paper uses | OK | Yes | Visited the site to ensure the content was relavent. | Kai Jones |
 | 8 | | | | | | | |
 | 9 | | | | | | | |
 | 10 | | | | | | | |
