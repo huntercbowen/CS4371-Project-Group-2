@@ -75,12 +75,16 @@ We added functionality to produce matplotlib *bar charts* and *confusion matrice
 
 ## Additional References
 
-TODO: Find 2 papers and add them here.
+**CICIoMT2024: A benchmark dataset for multi-protocol security assessment in IoMT by Sajjad Dadkhah, Euclides Carlos Pinto Neto, Raphael Ferreira, Reginald Chukwuka Molokwu, Somayeh Sadeghi, and Ali A. Ghorbani**: The paper by Mohammadi et al. (2024) uses the CICIoMT 2024 dataset introduced in this paper to train and evaluate the CNN Model.
 
-**CICIoMT2024: A benchmark dataset for multi-protocol security assessment in IoMT by Sajjad Dadkhah, Euclides Carlos Pinto Neto, Raphael Ferreira, Reginald Chukwuka Molokwu, Somayeh Sadeghi, and Ali A. Ghorbani**: Our paper uses the CICIoMT 2024 dataset introduced in this paper to train and evaluate the CNN Model 
+* [Link to paper](TODO)
 
-**Paper 2**: one representing contemporary work that acknowledges and builds upon the findings of the current paper
+**An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks by Mohammad T. Ikhlas, Pohanyar K. Khil, Malik M. Aslam, and Muhammad K. Shahzad**: Extended the CNN model built by Mohammadi et al. (2024) by adding an LTSM layer, so the model can learn patterns in network traffic over time. They reported achieving higher accuracy than the results from the original CNN.
+
+* [Link to paper](https://arxiv.org/abs/2606.05776)
 
 ## Acknowledgements
 
-We built our project on top of the work by **Alireza Mohammadi**, **Hosna Ghahramani**, **Seyyed Amir Asghari**, and **Medhi Aminian**. All credit for the original program goes to them. Here is a link to their original work: https://github.com/alirezamohamadiam/Securing-Healthcare-with-Deep-Learning-A-CNN-Based-Model-for-medical-IoT-Threat-Detection.
+We built our project on top of the work by **Alireza Mohammadi**, **Hosna Ghahramani**, **Seyyed Amir Asghari**, and **Medhi Aminian**. All credit for the original program goes to them. Here is a link to their original work: [Link to original GitHub repository](https://github.com/alirezamohamadiam/Securing-Healthcare-with-Deep-Learning-A-CNN-Based-Model-for-medical-IoT-Threat-Detection).
+
+The README for the original project can be found in `CS4371-Project-Group-2/docs/UPSTREAM_READMD.md`.
