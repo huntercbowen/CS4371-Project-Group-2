@@ -77,7 +77,7 @@ We added functionality to produce matplotlib *bar charts* and *confusion matrice
 
 TODO: Find 2 papers and add them here.
 
-**Paper 1**: one representing prior research, serving as the foundational bedrock for the current study
+**CICIoMT2024: A benchmark dataset for multi-protocol security assessment in IoMT by Sajjad Dadkhah, Euclides Carlos Pinto Neto, Raphael Ferreira, Reginald Chukwuka Molokwu, Somayeh Sadeghi, and Ali A. Ghorbani**: Our paper uses the CICIoMT 2024 dataset introduced in this paper to train and evaluate the CNN Model 
 
 **Paper 2**: one representing contemporary work that acknowledges and builds upon the findings of the current paper
 
