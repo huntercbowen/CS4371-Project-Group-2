@@ -7,7 +7,7 @@
 
 * conda
 * Python 3.12.*
-* pip
+* pip (install via conda)
 
 ### Installation
 
