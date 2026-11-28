@@ -173,7 +173,7 @@ def main():
                 try:
                     with temporarily_withhold(files):
                         # Specifies argument configuration & runs the model.
-                        run_cnn(attack_name, class_config = 19)
+                        run_cnn(attack_name, class_config = 19, max_rows_per_file = 1000)
 
                 except subprocess.CalledProcessError as error:
                     print(
