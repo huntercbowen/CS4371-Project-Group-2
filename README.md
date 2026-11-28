@@ -61,7 +61,7 @@
 
 #### Output:
 
-* For each run, Accuracy, Precision, Recall, and F1 scores are appended to the `metrics.csv` file found in `CS4371-Project-Group-2/results/csv`
+* For each run, Accuracy, Precision, Recall, F1 score, and Detection Rate are appended to the `metrics.csv` file found in `CS4371-Project-Group-2/results/csv`
 
 * For each run, a new bar chart and confusion matrix for the *class prediction breakdown* can be found in `CS4371-Project-Group-2/results/graphs`
 
@@ -69,7 +69,7 @@
 
 We created a CLI tool to make the process of hiding specific training data from the CNN model easier for users. Instead of having to manually pull `.csv` files from the `CS4371-Project-Group-2/data/train` directory, the CLI tool creates and uses a `.../data/.temp` directory for temporary storage of the withheld training data.
 
-We created a `.../results/csv/metrics.csv` file to store the Accuracy, Precision, Recall, and F1 scores for each run of the program for later comparison.
+We created a `.../results/csv/metrics.csv` file to store the Accuracy, Precision, Recall, F1 score, and Detection Rate for each run of the program for later comparison.
 
 We added functionality to produce matplotlib *bar charts* and *confusion matrices* that visually show the class breakdown of predictions that the model made for the instances of test data rows that are of the class type that was hidden. These graphs are stored in `.../results/graphs/`.
 
