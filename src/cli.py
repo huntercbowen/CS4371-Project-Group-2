@@ -101,7 +101,7 @@ def select_attack(attacks):
     return attack_name, files
 
 
-def run_cnn(attack_name, class_config = 2, max_rows_per_file = 1000):
+def run_cnn(attack_name, class_config = 2, max_rows_per_file = None):
     """Execute the original CNN training and evaluation script."""
 
     script_path = ROOT_DIR / 'src' / 'main.py'
