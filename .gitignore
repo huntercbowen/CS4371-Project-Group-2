@@ -12,12 +12,6 @@ data/**/*.zip
 !data/train/
 
 
-# Generated experiment results
-results/**
-!results/**/
-!results/**/.gitkeep
-
-
 # Saved models
 *.keras
 *.h5
