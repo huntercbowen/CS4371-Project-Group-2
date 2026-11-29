@@ -1,0 +1,7 @@
+{
+    "hidden_attack": "DDoS-ICMP",
+    "class_config": 2,
+    "max_rows_per_file": 1000,
+    "test_samples": 20186,
+    "sampling_method": "first_n_rows_per_file"
+}
