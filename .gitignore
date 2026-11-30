@@ -4,20 +4,18 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-# Dataset
-data/**/*.csv
-data/.temp/
-data/**/*.pcap
-data/**/*.zip
 
-# Generated experiment results
-results/**
-!results/**/
-!results/**/.gitkeep
+# Dataset
+data/.temp
+data/**/*.zip
+!data/test/
+!data/train/
+
 
 # Saved models
 *.keras
 *.h5
+
 
 # Local configuration
 .env
