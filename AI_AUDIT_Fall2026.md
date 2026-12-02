@@ -44,7 +44,7 @@ One log per team, kept in the root of your GitHub repository and updated as you 
 
 ## End-of-semester summary (fill in before the final demo)
 
-- Total AI outputs logged: ______ &nbsp;&nbsp; Verified correct: ______ &nbsp;&nbsp; Failed verification: ______
+- Total AI outputs logged: 9 &nbsp;&nbsp; Verified correct: 9 &nbsp;&nbsp; Failed verification: 0
 
 - The two most consequential AI failures (present these in Task 6, lessons learned):
 
@@ -53,3 +53,4 @@ One log per team, kept in the root of your GitHub repository and updated as you 
   - Failure 2:
 
 - Which verification habit saved your team the most time?
+  checking to see if the output of said program/function was accurate to our objective.
