@@ -1,16 +1,12 @@
 # CS 4371 - Team Project
 **Group 2:** Axel Suarez, Hunter Bowen, John Mattes, Kai Jones, Kyle Haake
 
-## Research Overview
+## Original Research Overview
 This project is based on the research paper Securing Healthcare with Deep Learning: A CNN-Based Model for Medical IoT Threat Detection by Mohammadi et al. (2024). In the original paper they developed  and trained a Convolutional Neural Network (CNN) on the CICIoMT2024 dataset to attempt to correctly classify malicious network traffic within IoMT environments, which achieved a classification accuracy of approximately 99%.
 
-Our projects builds upon this research by deliberately withholding selected attack categories from the dataset the model is trained on, to evaluate ability to generalize to unfamiliar attacks. We analyze through multiple experiments and investigate whether the model can recognize unseen network traffic as malicious despite having zero prior training on those specific attack types.
-
-
-
+Our project builds upon this study by deliberately withholding selected attack categories from the dataset the model is trained on to evaluate the model's ability to generalize to unfamiliar attacks. We investigate through multiple experiments, whether the model can recognize unseen network traffic as malicious despite having zero prior training on those specific attack types.
 
 ## Getting Started
-
 
 ### Prerequisites
 
@@ -79,6 +75,13 @@ Our projects builds upon this research by deliberately withholding selected atta
 We created a CLI tool to make the process of hiding specific training data from the CNN model easier for users. Instead of having to manually pull `.csv` files from the `CS4371-Project-Group-2/data/train` directory, the CLI tool creates and uses a `.../data/.temp` directory for temporary storage of the withheld training data.
 
 We created a `.../results/csv/metrics.csv` file to store the Accuracy, Precision, Recall, F1 score, and Detection Rate for each run of the program for later comparison.
+
+
+## Results
+| Our Detection Rates | Original Paper Detection Rates |
+| :---: | :---: |
+| ![Our rates](path/to/our_rates.png) | ![Paper rates](path/to/paper_rates.png) |
+
 
 We added functionality to produce matplotlib *bar charts* and *confusion matrices* that visually show the class breakdown of predictions that the model made for the instances of test data rows that are of the class type that was hidden. These graphs are stored in `.../results/graphs/`.
 
