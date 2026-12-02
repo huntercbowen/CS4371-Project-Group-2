@@ -77,19 +77,28 @@ We created a CLI tool to make the process of hiding specific training data from 
 We created a `.../results/csv/metrics.csv` file to store the Accuracy, Precision, Recall, F1 score, and Detection Rate for each run of the program for later comparison.
 
 
+We added functionality to produce matplotlib *bar charts* and *confusion matrices* that visually show the class breakdown of predictions that the model made for the instances of test data rows that are of the class type that was hidden. These graphs are stored in `.../results/graphs/`.
+
 ## Detection Rates
-| |
+
+![Detection Rate Comparison](results/graphs/detection-comparison.png)
 
 ## Individual Attack Results
 
-| Prediction Breakdown | Confusion Matrix |
-|---|---|
-| **DDoS-ICMP** | **DDoS-ICMP** |
-| ![](results/graphs/DDoS-ICMP_2026-11-29_16-20.png) | ![](results/graphs/confusion_matrix_2026-11-29_16-11.png) |
+| Attack Type | Prediction Breakdown | Confusion Matrix |
+|:---|:---:|:---:|
+| **DDoS-ICMP** | <img src="results/graphs/DDoS-ICMP_2026-11-29_16-20.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-29_16-11.png" width="450"> |
+| **DDoS-SYN** | <img src="results/graphs/DDoS-SYN_2026-11-29_18-22.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-29_18-10.png" width="450"> |
+| **DDoS-TCP** | <img src="results/graphs/DDoS-TCP_2026-11-29_17-35.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-29_17-16.png" width="450"> |
+| **DDoS-UDP** | <img src="results/graphs/DDoS-UDP_2026-11-29_18-51.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-29_18-34.png" width="450"> |
+| **DoS-ICMP** | <img src="results/graphs/DoS-ICMP_2026-11-30_16-16.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-30_16-12.png" width="450"> |
+| **DoS-SYN** | <img src="results/graphs/DoS-SYN_2026-11-30_20-03.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-30_20-03.png" width="450"> |
+| **DoS-TCP** | <img src="results/graphs/DoS-TCP_2026-11-28_23-29.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-28_23-29.png" width="450"> |
+| **DoS-UDP** | <img src="results/graphs/DoS-UDP_2026-11-28_22-29.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-28_22-29.png" width="450"> |
+| **MQTT-DDoS-Connect_Flood** | <img src="results/graphs/MQTT-DDoS-Connect_Flood_2026-11-29_11-35.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-29_11-12.png" width="450"> |
+| **Recon-Port_Scan** | <img src="results/graphs/Recon-Port_Scan_2026-11-29_12-30.png" width="450"> | <img src="results/graphs/confusion_matrix_2026-11-29_12-28.png" width="450"> |
 
 
-
-We added functionality to produce matplotlib *bar charts* and *confusion matrices* that visually show the class breakdown of predictions that the model made for the instances of test data rows that are of the class type that was hidden. These graphs are stored in `.../results/graphs/`.
 
 ## Additional References
 
