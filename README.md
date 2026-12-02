@@ -83,6 +83,7 @@ We added functionality to produce matplotlib *bar charts* and *confusion matrice
 
 ![Detection Rate Comparison](results/graphs/detection-comparison.png)
 
+
 ## Individual Attack Results
 
 | Attack Type | Prediction Breakdown | Confusion Matrix |
