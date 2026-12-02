@@ -80,6 +80,13 @@ We created a `.../results/csv/metrics.csv` file to store the Accuracy, Precision
 ## Detection Rates
 | |
 
+## Individual Attack Results
+
+| Prediction Breakdown | Confusion Matrix |
+|---|---|
+| **DDoS-ICMP** | **DDoS-ICMP** |
+| ![](results/graphs/DDoS-ICMP_2026-11-29_16-20.png) | ![](results/graphs/confusion_matrix_2026-11-29_16-11.png) |
+
 
 
 We added functionality to produce matplotlib *bar charts* and *confusion matrices* that visually show the class breakdown of predictions that the model made for the instances of test data rows that are of the class type that was hidden. These graphs are stored in `.../results/graphs/`.
