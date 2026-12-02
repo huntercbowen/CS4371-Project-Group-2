@@ -1,7 +1,16 @@
 # CS 4371 - Team Project
 **Group 2:** Axel Suarez, Hunter Bowen, John Mattes, Kai Jones, Kyle Haake
 
-## Getting Startedd
+## Research Overview
+This project is based on the research paper Securing Healthcare with Deep Learning: A CNN-Based Model for Medical IoT Threat Detection by Mohammadi et al. (2024). In the original paper they developed  and trained a Convolutional Neural Network (CNN) on the CICIoMT2024 dataset to attempt to correctly classify malicious network traffic within IoMT environments, which achieved a classification accuracy of approximately 99%.
+
+Our projects builds upon this research by deliberately withholding selected attack categories from the dataset the model is trained on, to evaluate ability to generalize to unfamiliar attacks. We analyze through multiple experiments and investigate whether the model can recognize unseen network traffic as malicious despite having zero prior training on those specific attack types.
+
+
+
+
+## Getting Started
+
 
 ### Prerequisites
 
