@@ -6,7 +6,7 @@ CS 4379H Cryptography, Fall 2026
 
 **Paper:** Securing Healthcare with Deep Learning: A CNN-Based Model for medical IoT Threat Detection 
 
-**AI assistant(s) used (name and version, e.g., "ChatGPT (GPT-5), Claude (Sonnet 5)"):** Claude (Opus 5)
+**AI assistant(s) used (name and version, e.g., "ChatGPT (GPT-5), Claude (Sonnet 5)"):** Claude (Opus 5), ChatGPT  (GPT-6)
 
 ## How to use this log
 
