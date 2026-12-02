@@ -39,7 +39,7 @@ One log per team, kept in the root of your GitHub repository and updated as you 
 | 6 | 11/28/2026 | Archaeologist | Found a paper that directly cites the Mohammadi et al (2024) paper. | OK | Yes | Checked the newer paper to ensure it actually cites the Mohammadi et al (2024) paper. Everything is correct except for the author names which was odd. | John Mattes |
 | 7 | 11/28/2026 | Archaeologist | Identified a significant source the Mohammadi et al (2024) paper uses | OK | Yes | Visited the site to ensure the content was relavent. | Kai Jones |
 | 8 | 11/13/2026 | Reproducability Checker | Produced explanations of the structure and functions of the matplotlib tool | OK  | Yes | Checked the matplotlib documentation on their site | Kai Jones |
-| 9 | | | | | | | |
+| 9 | 11/20/2026 | Reproducibility Checker | Produced code/structure of function create_csv_output| OK| Yes| I tested the program and saw the creation of metrics in metrics.csv | Axel Suarez|
 | 10 | | | | | | | |
 
 ## End-of-semester summary (fill in before the final demo)
