@@ -77,10 +77,9 @@ We created a CLI tool to make the process of hiding specific training data from 
 We created a `.../results/csv/metrics.csv` file to store the Accuracy, Precision, Recall, F1 score, and Detection Rate for each run of the program for later comparison.
 
 
-## Results
-| Our Detection Rates | Original Paper Detection Rates |
-| :---: | :---: |
-| ![Our rates](path/to/our_rates.png) | ![Paper rates](path/to/paper_rates.png) |
+## Detection Rates
+| |
+
 
 
 We added functionality to produce matplotlib *bar charts* and *confusion matrices* that visually show the class breakdown of predictions that the model made for the instances of test data rows that are of the class type that was hidden. These graphs are stored in `.../results/graphs/`.
