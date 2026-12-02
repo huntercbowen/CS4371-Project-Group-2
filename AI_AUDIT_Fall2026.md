@@ -35,16 +35,16 @@ One log per team, kept in the root of your GitHub repository and updated as you 
 | 2 | 9/28/2026 | Student Researcher | Ideas for further investigation on the chosen topic | OK | Yes | Compared the idea with the paper's multiclass classification problem and verified that class weights can be used during training to achieve desired results | Kai Jones |
 | 3 | 9/28/2026 | Student Researcher | An idea to improve the CNN model via further feature engineering and per-class metrics rather than aggregate metrics. | OK | Yes | Towards the end of their paper, the authors also mention that future studies based off of their work could be improved by further feature engineering for the CNN model to better realize more niche attack variants. | John Mattes |
 | 4 | 10/30/2026 | Student Researcher | An idea to hide attack types that the model performed well with from the training set to see if the model can still identify them as attacks versus as benign. | OK | Yes | We verified which classes the model recommended to hide which were the ones that the model had great success in labeling correctly when testing. | John Mattes |
-| 5 | 11/24/2026 | Reproducability Checker | Generates a PNG file displaying the resulting confusion matrices using matplotlib. | OK | Yes | Compare outputs between PNG image and the terminal | Kyle Haake |
-| 6 | 11/28/2026 | Archaeologist | Found a paper that directly cites the Mohammadi et al (2024) paper. | OK | Yes | Checked the newer paper to ensure it actually cites the Mohammadi et al (2024) paper. Everything is correct except for the author names which was odd. | John Mattes |
-| 7 | 11/28/2026 | Archaeologist | Identified a significant source the Mohammadi et al (2024) paper uses | OK | Yes | Visited the site to ensure the content was relavent. | Kai Jones |
-| 8 | 11/13/2026 | Reproducability Checker | Produced explanations of the structure and functions of the matplotlib tool | OK  | Yes | Checked the matplotlib documentation on their site | Kai Jones |
-| 9 | 11/20/2026 | Reproducibility Checker | Produced code/structure of function create_csv_output| OK| Yes| I tested the program and saw the creation of metrics in metrics.csv | Axel Suarez|
-| 10 | | | | | | | |
+| 5 | 11/6/2026 | Reproducibility Checker | Used ChatGPT to help create directory, import, and run original CNN implementation. Helped conceptualize layout for CLI and attack withholding process. | OK | Yes | CNN ran and was able to reproduce results from the original project. | Hunter Bowen |
+| 6 | 11/24/2026 | Reproducability Checker | Generates a PNG file displaying the resulting confusion matrices using matplotlib. | OK | Yes | Compare outputs between PNG image and the terminal | Kyle Haake |
+| 7 | 11/28/2026 | Archaeologist | Found a paper that directly cites the Mohammadi et al (2024) paper. | OK | Yes | Checked the newer paper to ensure it actually cites the Mohammadi et al (2024) paper. Everything is correct except for the author names which was odd. | John Mattes |
+| 8 | 11/28/2026 | Archaeologist | Identified a significant source the Mohammadi et al (2024) paper uses | OK | Yes | Visited the site to ensure the content was relavent. | Kai Jones |
+| 9 | 11/13/2026 | Reproducability Checker | Produced explanations of the structure and functions of the matplotlib tool | OK  | Yes | Checked the matplotlib documentation on their site | Kai Jones |
+| 10 | 11/20/2026 | Reproducibility Checker | Produced code/structure of function create_csv_output| OK| Yes| I tested the program and saw the creation of metrics in metrics.csv | Axel Suarez|
 
 ## End-of-semester summary (fill in before the final demo)
 
-- Total AI outputs logged: 9 &nbsp;&nbsp; Verified correct: 9 &nbsp;&nbsp; Failed verification: 0
+- Total AI outputs logged: 10 &nbsp;&nbsp; Verified correct: 10 &nbsp;&nbsp; Failed verification: 0
 
 - The two most consequential AI failures (present these in Task 6, lessons learned):
 
