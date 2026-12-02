@@ -1,7 +1,7 @@
 # CS 4371 - Team Project
 **Group 2:** Axel Suarez, Hunter Bowen, John Mattes, Kai Jones, Kyle Haake
 
-## Getting Started
+## Getting Startedd
 
 ### Prerequisites
 
