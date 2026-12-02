@@ -1,1 +1,11 @@
 Attack, Our Detection Rate, Papers Detection Rate
+MQTT-DDoS-Connect_Flood, 99.99761
+Recon-Port_Scan, 94.86341
+DoS-UDP, 99.99927
+DoS-TCP, 99.99878
+DDoS-ICMP, 99.99886
+DDoS-SYN, 99.89849
+DDoS-TCP, 99.92004
+DDoS-UDP, 99.97901
+DoS-ICMP, 99.98476
+DoS-SYN, 1.0
